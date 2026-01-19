@@ -397,6 +397,42 @@ If you use this software, please cite it using the metadata in [`CITATION.cff`](
 
 **Paper status:** Draft in `paper/draft.tex` (build with `latexmk -pdf paper/draft.tex`)
 
+## Interactive Learning: Seam Weaver Game 🎮
+
+**[Play Seam Weaver →](https://macmayo1993.github.io/Antipodal-Neural-Net/)**
+
+Seam Weaver is an interactive puzzle game that transforms the abstract concepts of seam-lattice theory into visceral, playable experiences. Players manipulate a toroidal lattice to achieve coherence through cascade dynamics, discovering the power of critical thresholds through hands-on experimentation.
+
+### What You'll Learn by Playing
+
+- **Critical Thresholds (k* ≈ 0.721)**: Feel the difference between subcritical, critical, and supercritical regimes
+- **Cascade Dynamics**: Witness how minimal interventions trigger system-wide transformations
+- **Parity Energy**: Understand distance from coherence as a Z₂ symmetry measure
+- **Phase Transitions**: Experience the irreversible "aha moment" when crossing the seam
+- **Antipodal Symmetry**: Explore toroidal geometry and sign-flip invariance
+
+### Quick Start
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+Visit `http://localhost:3000` to play locally, or try the [live demo](https://macmayo1993.github.io/Antipodal-Neural-Net/).
+
+### Game Features
+
+- **10 Progressive Levels** teaching different concepts (subcritical trap, supercritical chaos, critical balance, etc.)
+- **Interactive Visualization** with real-time cascade animations
+- **Educational Overlays** explaining the science behind each mechanic
+- **Difficulty Progression** from introductory puzzles to grand challenges
+- **Star Rating System** rewarding efficient solutions
+
+The game provides visceral intuition for seam-gating mechanisms, MDL-optimal phase transitions, and irreversible understanding moments in learning systems.
+
+See [`web/README.md`](web/README.md) for detailed game documentation.
+
 ## License
 
 See [LICENSE](LICENSE) file for details.
